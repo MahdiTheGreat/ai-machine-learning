@@ -73,7 +73,7 @@ A comprehensive monorepo consolidating machine learning systems, deep learning a
 * **Applied Linear Algebra Algorithms ([`linearAlgebra`](projects/linearAlgebra/)):**  
   Mathematical implementations of matrix factorizations, singular value decomposition (SVD), and linear system solvers.
 * **Adversarial Search & Game Engines ([`Game-playing-systems`](projects/Game-playing-systems/)):**  
-  Game-playing decision systems utilizing Minimax search with Alpha-Beta pruning heuristics.
+  Built Monte Carlo Tree Search (MCTS) agents for Tic-Tac-Toe with custom rollouts, UCB1 exploration, and scalability across board dimensions, alongside heuristic adversarial strategies (fork detection and blocking).
 * **Demographic Statistical Modeling ([`DependencyRatio`](projects/DependencyRatio/)):**  
   Statistical regression and demographic analysis tracking economic dependency metrics.
 
